@@ -1,11 +1,11 @@
 {
-  "version": "1.0.7",
-  "notes": "Versión 1.0.7 de Enerfit",
-  "pub_date": "2026-12-08T15:03:03.185Z",
+  "version": "1.0.8",
+  "notes": "Versión 1.0.8 de Enerfit",
+  "pub_date": "2026-12-08T15:42:13.197Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQ0lpeE1TREtUbnU0bWpaa3llc0hXZnBvZGsxaEwwT2VGMml3WVFEbDVITHVBYml2aWovVU56VnZPV3U5dmhpS0wwcmdwMXdoL2ZydGtDV1FlT2FESDZvVnNVNWttSmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyMTgyCWZpbGU6RW5lcmZpdF8xLjAuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjcKVEpVQXJrVXdLeHcvMHRja0pCdXBPeFZ2cjhpU3o4ZUFrOGtnNFpvVVk2REJ3RGZYOXo3TVhManE4UmVGbm90eldRVUFUamxwSGJvdU15dkdncEl2REE9PQo=",
-      "url": "https://raw.githubusercontent.com/jorgrodri/enerfit-updates/main/windows/x64/Enerfit_1.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQ0lpeE1TREtUbmduK1pGNXgvNXk0U1Y4SHN2bEhyUGcxY1FCYytrWVFISnNUbWNqamp5NHVDUzN3bTc0SHB0NUZtRmZYRDIydHZqUC9PM0kwRWFFNDU3aU9jTXM5UmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ0NTMzCWZpbGU6RW5lcmZpdF8xLjAuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgKbWtlM2EwdXhoVElqQzE1ek1KVytwSzdMVmd3Z0xMd0ZLSVEwbjJwaHpuNU1zaldCaUhmVStvSEh3ZkpucVdjOWZJYjNqZ1ZDZnU1MkgrRjVKRnNhQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/jorgrodri/enerfit-updates/main/windows/x64/Enerfit_1.0.8_x64-setup.exe"
     }
   }
 }
