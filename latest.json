@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "notes": "Versión 1.0.5 de Enerfit",
-  "pub_date": "2026-12-03T20:16:57.387Z",
+  "version": "1.0.6",
+  "notes": "Versión 1.0.6 de Enerfit",
+  "pub_date": "2026-12-08T14:49:46.685Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQ0lpeE1TREtUbnNncng4aG53QS92L0ZoSHZvSFBhSU1UMXcyK3hmc0lnb3BRcDZ0aEhrWW5aRDI5Rm82V0FmRWNkdXQwREViUnlIYnU2YXBEQmJOYUI3MmQwNzRyWFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5MDE2CWZpbGU6RW5lcmZpdF8xLjAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUKUnMva1U4c3V1RDZMSS93R2RTWG4ybUlSa0V4UWxBd0JnNXZUM2hJL29OajlWOUtHQzZtRW5NeDZhSFBpRHlMeSticUVYcHpWSTRsdEZzTWFxUEh2Q2c9PQo=",
-      "url": "https://gymnasio-enerfit-gymnasio-enerfit-update-aa8192-185-176-254-166.sslip.io/windows/x64/Enerfit_1.0.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQ0lpeE1TREtUbmhwenVLaEhuaUFvWFRmSEpmRlF1d2cxTkZiMm9FQ2x2UDJ1WnFoK1NwWFd6TWRkcDM4cTR5U2tCZGFMa1hUa0dIN2w0NFVLQjdaVXk4MnBkV1g0OFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxMzg2CWZpbGU6RW5lcmZpdF8xLjAuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYKWFh0dlAzc1VhNWJWTzFKTDBSWlQ4d0FRTmNKalk2L1FBQ2ZoVDNYZjhxRzB2dml6Yi9qZzZURkQxRHplUU9yaHZPTU5MREJka1dqYWg5aElJMVJZQVE9PQo=",
+      "url": "https://raw.githubusercontent.com/jorgrodri/enerfit-updates/main/windows/x64/Enerfit_1.0.6_x64-setup.exe"
     }
   }
 }
